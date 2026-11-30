@@ -22,6 +22,9 @@ const quicksand = Quicksand({
 export const metadata: Metadata = {
   title: "Ortovets",
   description: "",
+  icons: {
+    icon: '/img/nav-logo.png'
+  }
 };
 
 export default function RootLayout({
